@@ -1,2 +1,2 @@
-print("Hello world")
+print("Hello github")
 print(2+3)
